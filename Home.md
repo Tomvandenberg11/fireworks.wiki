@@ -3,5 +3,5 @@ Hierin heb ik mijn logboek geschreven en aantekeningen over de Weekly Nerds en t
 
 
 ### Inhoudsopgave
-- [Logboek](https://github.com/Tomvandenberg11/fireworks/wiki/logboek)
-- [Aantekeningen](https://github.com/Tomvandenberg11/fireworks/wiki/aantekeningen)
+- [Logboek 📒](https://github.com/Tomvandenberg11/fireworks/wiki/logboek)
+- [Aantekeningen 📝](https://github.com/Tomvandenberg11/fireworks/wiki/aantekeningen)
