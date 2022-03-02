@@ -1,3 +1,3 @@
 - [Home 🏠](https://github.com/Tomvandenberg11/fireworks/wiki)
 - [Logboek 📒](https://github.com/Tomvandenberg11/fireworks/wiki/logboek)
-- [Aantekeningen 📝](https://github.com/Tomvandenberg11/fireworks/wiki/aantekeningen)
+- [Weekly Nerds 📝](https://github.com/Tomvandenberg11/fireworks/wiki/weekly-nerds)
