@@ -2,8 +2,8 @@
 
 - Freelancer 
 - Awwwards beoordelaar 
-- Voorheen bij wetransfer 
-- Voorheen Matice
+- Voorheen werkend bij WeTransfer 
+- Voorheen werkend bij Matice
 
 Designing as developer
 Accessibility
@@ -34,7 +34,7 @@ CSS is for coding (automata, small patterns, complex apps, pseudo-random, multim
 
 Clip path and blender mode is not for styling, but for drawing 
 
-‘In a world of JavaScript frameworks and over-engineered websites, embrace the simplicity and freshness using plain HTML and CSS’
+> In a world of JavaScript frameworks and over-engineered websites, embrace the simplicity and freshness using plain HTML and CSS
 
 [De Codepen van Alvaro](https://codepen.io/alvaromontoro)
 
