@@ -100,3 +100,19 @@ The declaration met de hoogste specificity wins.
 
 #### Order of appearance 
 The last one in declaration order wins
+
+
+## Weekly Nerd 3: Fenna de Wilde 
+- oud studente 
+- Front end developer
+- Bakken & bæk
+- Voorheen Build in Amsterdam
+
+Toegankelijkheid is heel belangrijk. Goed voorbeeld is website moooi. 
+- altijd focus State
+- Focus lock
+- Escape voor overlays 
+- Cas max width: ch op tekst voor goede leesbaarheid voor alle schermgroottes 
+- Preferred reduced motion
+- Sliders op tab animeren
+- Teksten toevoegen op buttons voor screen reader 
