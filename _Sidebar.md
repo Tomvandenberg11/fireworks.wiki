@@ -1,0 +1,3 @@
+- [Home 🏠](https://github.com/Tomvandenberg11/fireworks/wiki/logboek)
+- [Logboek 📒](https://github.com/Tomvandenberg11/fireworks/wiki/logboek)
+- [Aantekeningen 📝](https://github.com/Tomvandenberg11/fireworks/wiki/aantekeningen)
