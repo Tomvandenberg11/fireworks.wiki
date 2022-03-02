@@ -78,11 +78,15 @@ Alles wat in een style attribute zit is zal winnen
 
 #### Layers 
 You get to slice up some styles in several layers. 
-The cascade are bepaalt by order of appearance 
+The cascade wordt bepaalt bij order of appearance 
+``` css
 @layer reset {}
-Base
+@later base {}
 @layer components {} 
-Utilities. Utilities wins
+@layer utilities {} 
+```
+
+Utilities wins
 
 Maximaal 1 Anonymous layer
 
