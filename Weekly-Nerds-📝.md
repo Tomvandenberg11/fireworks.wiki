@@ -116,3 +116,14 @@ Toegankelijkheid is heel belangrijk. Goed voorbeeld is website moooi.
 - Preferred reduced motion
 - Sliders op tab animeren
 - Teksten toevoegen op buttons voor screen reader 
+
+## Talk: Nils Binder
+- CSS wizard
+- 9elements website: https://9elements.com/
+- Nils his blogposts: https://9elements.com/blog/author/nils/
+
+Tijdens de talk van Nils ging hij live coderend laten zien hoe hij een paginadesign van David Carson's magazine ‘Raygun’ bouwde met CSS.
+
+Final CodePen: https://codepen.io/enbee81/pen/dypOZqP?editors=1100
+
+My Personal Website (forgot to show this): https://ichimnetz.com/
