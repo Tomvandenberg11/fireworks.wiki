@@ -13,7 +13,7 @@ Vandaag ben ik begonnen met de explosie voor de vuurpijlen. Ik heb hierbij gezoc
 Vandaag hadden we een college van Sanne over details in ontwerpen. Daarna heb ik doorgewerkt aan mijn eindopdracht. Ik ben verder gegaan met de darkmode van de website, om ervoor de zorgen dat het vuurwerk alleen in dark-mode te zien is.
 
 ### Week 3
-#### Donderdag
+#### Woensdag
 Vandaag ben ik begonnen met het refactoren van mijn code. Ik heb veel classes, id's en `position: 'absolute'` gebruikt en het is beter om dit op te schonen en wat netter te coderen. Daarna heb ik mijn Readme en Wiki bijgewerkt. Daarna ben ik verder gegaan met de explosie die ik van kleur wil veranderen. Ik heb hier geprobeerd om met `radiobuttons` de custom properties aan de passen op deze manier:
 
 ```css
@@ -31,6 +31,12 @@ Vandaag ben ik begonnen met het refactoren van mijn code. Ik heb veel classes, i
 ```
 
 Dit werkte niet zoals verwacht. 
+
+
+#### Woensdag
+Vandaag heb ik met behulp van Sanne de verschillende kleuren pijlen voor elkaar gekregen. Daarna ben ik verder gegaan met alle onnodige ID's, classes en `position: absolute' te verwijderen. Ik heb het voor elkaar gekregen om alleen de CSS selectoren te te gebruiken in plaats van ID's en classes. Verder heb ik nu alleen nog maar `position: absolute' op de pijlen, voor het grid heb ik `display: grid` gebruikt. 
+
+Daarna heb ik aanpassingen gedaan aan de pijl en de animatie. De animatie zorgt er nu voor dat de pijl twee rondjes maakt. 
 
 
 ### Bronnen 
