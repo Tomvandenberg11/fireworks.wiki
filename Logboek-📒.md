@@ -34,13 +34,15 @@ Dit werkte niet zoals verwacht.
 
 
 #### Donderdag
-Vandaag heb ik met behulp van Sanne de verschillende kleuren pijlen voor elkaar gekregen. Daarna ben ik verder gegaan met alle onnodige ID's, classes en `position: absolute` te verwijderen. Ik heb het voor elkaar gekregen om alleen de CSS selectoren te te gebruiken in plaats van ID's en classes. Verder heb ik nu alleen nog maar `position: absolute'` op de pijlen, voor het grid heb ik `display: grid` gebruikt. 
+Vandaag heb ik met behulp van Sanne de verschillende kleuren pijlen voor elkaar gekregen. Daarna ben ik verder gegaan met alle onnodige ID's, classes en `position: absolute` te verwijderen. Ik heb het voor elkaar gekregen om alleen de CSS selectoren te te gebruiken in plaats van ID's en classes. Verder heb ik nu alleen nog maar `position: absolute` op de pijlen, voor het grid heb ik `display: grid` gebruikt. 
 
 Daarna heb ik aanpassingen gedaan aan de pijl en de animatie. De animatie zorgt er nu voor dat de pijl twee rondjes maakt. 
 
 ### Week 4
 #### Woensdag
-Vandaag ben ik begonnen met het aanpassen van de aansteek knop. Ik wil hiervan een aansteker maker die de vuurpijl aansteekt. Hiervoor heb ik gedeeltelijk een clip-path toegevoegd. Voor het begin van dit vak had ik nog nooit met clip-path gewerkt, dus dat is wel een eye-opener.
+Vandaag ben ik begonnen met het aanpassen van de aansteek knop. Ik wil hiervan een aansteker maker die de vuurpijl aansteekt. Hiervoor heb ik gedeeltelijk een clip-path toegevoegd. Voor het begin van dit vak had ik nog nooit met clip-path gewerkt, dus dat is wel een eye-opener. 
+
+Verder heb ik vandaag een realistischere vuurpijl gemaakt met clip-path. Ook heb ik gemixte explosie kleuren toegevoegd. Dit heb ik gedaan met `nth-of-type(3n+1)`. Ik wist niet dat dit een optie was in CSS, dus het was de eerste keer dat ik dit gebruikte.
 
 ### Bronnen 
 - https://developer.mozilla.org/en-US/docs/Web/CSS/clip-path
